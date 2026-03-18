@@ -1,0 +1,30 @@
+{
+    "name": "bawaal/bawaal",
+    "description": "A compiled programming language built from scratch in PHP",
+    "type": "project",
+    "license": "MIT",
+    "minimum-stability": "stable",
+    "require": {
+        "php": "^8.3"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Bawaal\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Bawaal\\Tests\\": "tests/"
+        }
+    },
+    "bin": [
+        "bin/bawaal"
+    ],
+    "config": {
+        "sort-packages": true,
+        "optimize-autoloader": true
+    }
+}
